@@ -1,0 +1,28 @@
+{
+  "name": "vehicle_breakdown_server",
+  "version": "1.0.0",
+  "description": "Smart Vehicle Breakdown Assistance Backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "dev:backend": "npm run dev --prefix server",
+    "dev:frontend": "npm run dev --prefix client"
+  },
+  "author": "Yuvraj",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.15.0",
+    "bcryptjs": "^2.4.3",
+    "concurrently": "^9.2.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.5.1",
+    "socket.io": "^4.7.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
